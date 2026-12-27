@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberAware Quest</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1 class="glitch" data-text="CyberAware Quest">CyberAware Quest</h1>
+            <p>Five everyday online situations. What would you do?</p>
+            <button id="start-btn" class="primary-btn">Let's Play</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <header>
+                <div class="stat-box">
+                    <span class="stat-label">Security Score</span>
+                    <span id="score-display" class="stat-value">100</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Threat Level</span>
+                    <span id="threat-display" class="stat-value threat-low">LOW</span>
+                </div>
+            </header>
+
+            <main>
+                <div id="scenario-container" class="glass-panel">
+                    <div id="question-count"></div>
+                    <h2 id="scenario-title">Scenario Title</h2>
+                    <p id="scenario-description">Scenario description goes here...</p>
+                    <div id="options-container">
+                        <!-- Options injected via JS -->
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Feedback Modal -->
+        <div id="feedback-modal" class="modal">
+            <div class="glass-panel modal-content">
+                <h3 id="feedback-title">Result</h3>
+                <p id="feedback-text">Feedback text goes here...</p>
+                <button id="next-btn" class="primary-btn">Continue</button>
+            </div>
+        </div>
+
+        <!-- Game Over / End Screen -->
+        <div id="end-screen" class="screen">
+            <div class="glass-panel">
+                <h1 id="end-title">Simulation Complete</h1>
+                <p id="end-message">Final Report</p>
+                <div class="final-stats">
+                    <p>Final Score: <span id="final-score">100</span></p>
+                </div>
+                <button id="restart-btn" class="primary-btn">Play Again</button>
+            </div>
+        </div>
+        <footer style="text-align:center; margin-top:1.5rem;">Made by Saman Aslam</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
